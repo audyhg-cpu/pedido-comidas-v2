@@ -6,3 +6,7 @@ compatibility_date = "2026-09-24"
 binding = "DB"
 database_name = "pedido-comida-db"
 database_id = "124ec8ec-b84e-440f-8cbb-751e575b38b6"
+
+[[previews.d1_databases]]
+binding = "DB"
+database_id = "a5d6661d-1c37-4493-89f2-6f9e03561b70"
